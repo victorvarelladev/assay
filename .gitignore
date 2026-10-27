@@ -1,0 +1,32 @@
+# Segredos
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+mutants/
+
+# Node
+node_modules/
+dist/
+
+# Modelos e dados locais
+*.gguf
+*.safetensors
+models/
+.cache/
+
+# Editores e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
